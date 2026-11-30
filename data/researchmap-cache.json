@@ -2,7 +2,7 @@
   "version": 1,
   "permalink": "tokuo",
   "lang": "en",
-  "updatedAt": "2026-11-23T00:48:52.369Z",
+  "updatedAt": "2026-11-30T01:55:40.519Z",
   "sections": {
     "research_interests": [
       {
@@ -392,6 +392,87 @@
     "committee_memberships": [],
     "awards": [],
     "published_papers": [
+      {
+        "@id": "https://api.researchmap.jp/tokuo/published_papers/55531338",
+        "@type": "published_papers",
+        "@reverse": "https://api.researchmap.jp/tokuo/published_papers",
+        "rm:id": "55531338",
+        "rm:user_id": "6000005765",
+        "display": "disclosed",
+        "major_achievement": true,
+        "rm:creator_id": "6000005765",
+        "rm:creator_type": "myself",
+        "rm:created": "2026-11-24T10:15:06Z",
+        "rm:modifier_id": "6000005765",
+        "rm:modifier_type": "myself",
+        "rm:modified": "2026-11-24T10:17:08Z",
+        "paper_title": {
+          "en": "Spectral arithmetic over orthomodular lattices"
+        },
+        "authors": {
+          "en": [
+            {
+              "name": "Kenji Tokuo"
+            }
+          ]
+        },
+        "published_paper_owner_roles": [
+          "lead",
+          "corresponding"
+        ],
+        "description": {
+          "en": "Spectral families provide a representation of observables in quantum logic. This paper develops an addition operation for bounded spectral quantities over orthomodular lattices to examine the relation between familiar arithmetic behavior and lattice structure. The operation extends the established addition of bounded observables. Under this operation, bounded spectral quantities form an abelian group precisely when the lattice is Boolean. Conjugating the operation by spectral negation yields a dual sum, and equality of the primal and dual sums characterizes modularity. A modular non-Boolean example separates these two regimes concretely."
+        },
+        "publisher": {
+          "en": "Walter de Gruyter GmbH"
+        },
+        "publication_date": "2026-11",
+        "publication_name": {
+          "en": "Mathematica Slovaca"
+        },
+        "languages": [
+          "eng"
+        ],
+        "referee": true,
+        "published_paper_type": "scientific_journal",
+        "is_international_journal": true,
+        "rm:is_open_access": false,
+        "identifiers": {
+          "doi": [
+            "10.1515/ms-2026-0770"
+          ],
+          "issn": [
+            "0139-9918"
+          ],
+          "e_issn": [
+            "1337-2211"
+          ],
+          "rm:research_project_id": [
+            "45689164"
+          ]
+        },
+        "see_also": [
+          {
+            "label": "doi",
+            "@id": "https://doi.org/10.1515/ms-2026-0770",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://www.degruyterbrill.com/document/doi/10.1515/ms-2026-0770/xml",
+            "label": "url",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://www.degruyterbrill.com/document/doi/10.1515/ms-2026-0770/pdf",
+            "label": "url",
+            "is_downloadable": false
+          },
+          {
+            "@id": "https://api.researchmap.jp/tokuo/research_projects/45689164",
+            "label": "rm:research_project_id"
+          }
+        ]
+      },
       {
         "@id": "https://api.researchmap.jp/tokuo/published_papers/54745028",
         "@type": "published_papers",
