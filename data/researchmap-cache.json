@@ -2,7 +2,7 @@
   "version": 1,
   "permalink": "tokuo",
   "lang": "en",
-  "updatedAt": "2026-11-30T01:55:40.519Z",
+  "updatedAt": "2026-12-07T01:51:37.909Z",
   "sections": {
     "research_interests": [
       {
@@ -486,7 +486,7 @@
         "rm:created": "2026-08-26T09:02:58Z",
         "rm:modifier_id": "6000005765",
         "rm:modifier_type": "myself",
-        "rm:modified": "2026-10-06T07:13:44Z",
+        "rm:modified": "2026-12-04T07:33:22Z",
         "paper_title": {
           "en": "Strict implication in quantum modal logic"
         },
@@ -505,7 +505,7 @@
           "en": "Quantum logic has no canonical implication connective, and polynomial candidates differ in the inferential principles they satisfy. We study a relational strict implication in quantum modal logic and interpret it through the modal accessibility relation. On reflexive modal frames, a formula formed with this connective is valid exactly when its antecedent semantically entails its consequent. The connective therefore internalizes semantic consequence. The forcing condition links modal accessibility to non-orthogonality. Consequently, any formula whose principal connective is this strict implication has the same truth value throughout each component determined by non-orthogonality. The truth set of each such formula therefore belongs to the Boolean algebra of unions of these components. We also establish further semantic laws and analyze quantum disjunction, contraposition, and nested implications."
         },
         "publisher": {
-          "en": "Oxford University Press"
+          "en": "Oxford University Press (OUP)"
         },
         "publication_date": "2026-10",
         "publication_name": {
@@ -524,8 +524,11 @@
           "doi": [
             "10.1093/jigpal/jzag052"
           ],
-          "rm:research_project_id": [
-            "45689164"
+          "issn": [
+            "1367-0751"
+          ],
+          "e_issn": [
+            "1368-9894"
           ]
         },
         "see_also": [
@@ -535,8 +538,9 @@
             "is_downloadable": false
           },
           {
-            "@id": "https://api.researchmap.jp/tokuo/research_projects/45689164",
-            "label": "rm:research_project_id"
+            "@id": "https://academic.oup.com/jigpal/article-pdf/34/6/jzag052/71608732/jzag052.pdf",
+            "label": "url",
+            "is_downloadable": false
           }
         ]
       },
