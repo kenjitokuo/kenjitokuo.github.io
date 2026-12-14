@@ -2,7 +2,7 @@
   "version": 1,
   "permalink": "tokuo",
   "lang": "en",
-  "updatedAt": "2026-12-07T01:51:37.909Z",
+  "updatedAt": "2026-12-14T08:58:21.359Z",
   "sections": {
     "research_interests": [
       {
@@ -1949,6 +1949,74 @@
     ],
     "books_etc": [],
     "presentations": [
+      {
+        "@id": "https://api.researchmap.jp/tokuo/presentations/55637417",
+        "@type": "presentations",
+        "@reverse": "https://api.researchmap.jp/tokuo/presentations",
+        "rm:id": "55637417",
+        "rm:user_id": "6000005765",
+        "display": "disclosed",
+        "major_achievement": true,
+        "rm:creator_id": "6000005765",
+        "rm:creator_type": "myself",
+        "rm:created": "2026-12-10T11:18:32Z",
+        "rm:modifier_id": "6000005765",
+        "rm:modifier_type": "myself",
+        "rm:modified": "2026-12-10T11:19:22Z",
+        "presentation_title": {
+          "ja": "A Lambda Calculus Based on Quantum Logic",
+          "en": "A Lambda Calculus Based on Quantum Logic"
+        },
+        "presenters": {
+          "ja": [
+            {
+              "name": "徳尾健司"
+            }
+          ],
+          "en": [
+            {
+              "name": "Kenji Tokuo"
+            }
+          ]
+        },
+        "event": {
+          "ja": "証明論・計算論シンポジウム 2026",
+          "en": "Symposium on Proof Theory and Computation Theory 2026"
+        },
+        "publication_date": "2026-12",
+        "from_event_date": "2026-12-07",
+        "to_event_date": "2026-12-09",
+        "invited": false,
+        "languages": [
+          "jpn"
+        ],
+        "presentation_type": "oral_presentation",
+        "dataset": {
+          "dataset_name": "qulam_talk.pdf",
+          "dataset_type": "published",
+          "access_url": "https://researchmap.jp/tokuo/presentations/55637417/attachment_file.pdf",
+          "rm:media_type": "application/pdf",
+          "rm:use_password": false,
+          "thumbnail_url": "https://researchmap.jp/tokuo/presentations/55637417/attachment_file.pdf?thumbnail"
+        },
+        "location": {
+          "ja": "東京科学大学",
+          "en": "Institute of Science Tokyo"
+        },
+        "address_country": "JPN",
+        "rm:is_open_access": false,
+        "identifiers": {
+          "rm:research_project_id": [
+            "45689164"
+          ]
+        },
+        "see_also": [
+          {
+            "@id": "https://api.researchmap.jp/tokuo/research_projects/45689164",
+            "label": "rm:research_project_id"
+          }
+        ]
+      },
       {
         "@id": "https://api.researchmap.jp/tokuo/presentations/39589037",
         "@type": "presentations",
